@@ -1,0 +1,61 @@
+{
+  "server": {
+    "name": "Unified Documentation Server",
+    "version": "1.0.0",
+    "description": "A comprehensive MCP server for documentation search, weather, and calculations"
+  },
+  "tools": {
+    "search_documentation": {
+      "description": "Search for documentation using web search",
+      "parameters": {
+        "query": "string",
+        "fetch_content": "boolean (optional)"
+      }
+    },
+    "get_weather": {
+      "description": "Get current weather information for a city",
+      "parameters": {
+        "city": "string",
+        "country_code": "string (optional, default: US)"
+      }
+    },
+    "calculate": {
+      "description": "Perform basic mathematical calculations",
+      "parameters": {
+        "expression": "string"
+      }
+    },
+    "analyze_url": {
+      "description": "Analyze and extract information from a URL",
+      "parameters": {
+        "url": "string"
+      }
+    }
+  },
+  "resources": {
+    "config://server-info": "Get information about this MCP server",
+    "help://usage": "Get help information for using this server"
+  },
+  "prompts": {
+    "research_assistant": {
+      "description": "Generate a research prompt for a given topic",
+      "parameters": {
+        "topic": "string",
+        "depth": "string (optional: basic, detailed, comprehensive)"
+      }
+    },
+    "weather_briefing": {
+      "description": "Generate a weather briefing prompt",
+      "parameters": {
+        "location": "string"
+      }
+    }
+  },
+  "api_keys_required": [
+    "SERPER_API_KEY",
+    "OPENWEATHER_API_KEY",
+    "ANTHROPIC_API_KEY"
+  ],
+  "transport": "stdio",
+  "timeout": 10
+}
