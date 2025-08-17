@@ -59,25 +59,23 @@ cd mcp-chat-assistant
 
 # Install dependencies
 pip install -r requirements.txt
+```
 # or
+```bash
 uv add -r requirements.txt
+```
 Setup Environment
-bash
-Copy
-Edit
+```bash
 cp .env.example .env
+```
 Edit .env:
-
-env
-Copy
-Edit
+```bash
 ANTHROPIC_API_KEY=your_anthropic_api_key_here
 SERPER_API_KEY=your_serper_api_key_here
 OPENWEATHER_API_KEY=your_openweather_api_key_here
+```
 Run the App
-Option 1 (recommended):
 
-bash
-Copy
-Edit
+```bash
 python scripts/run_all.py
+```
